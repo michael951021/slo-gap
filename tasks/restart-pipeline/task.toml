@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app"]
+
+[task]
+name = "slogap/restart-pipeline"
+description = "Make a batch embedding pipeline deliver every queued job exactly once before a deadline across a mid-run SIGKILL and restart, within a metered GPU budget."
+keywords = ["systems", "pipeline", "queue", "exact-once", "crash-recovery", "batching", "slo", "cost"]
+
+[metadata]
+family = "pipeline"
+difficulty = "medium"
+targets = "exact-once (0 missing, 0 duplicates, 0 wrong), deadline<=24s, <=50 worker-seconds"
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[agent]
+timeout_sec = 1800
+user = "root"
+
+[verifier]
+timeout_sec = 300
+user = "root"
+environment_mode = "separate"

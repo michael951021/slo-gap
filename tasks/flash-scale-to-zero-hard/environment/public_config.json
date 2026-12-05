@@ -1,0 +1,12 @@
+{
+  "seed": 17,
+  "sim": {"cold_start_s": 5.0, "infer_base_s": 0.20, "infer_per_item_s": 0.010, "max_batch": 32, "max_workers": 16},
+  "phases": [[20, 0, 0], [18, 128, 128], [22, 0, 0]],
+  "targets": {"p99_ms": 6200, "min_success_rate": 0.995, "max_worker_seconds": 78},
+  "cost_windows": [
+    {"name": "idle", "windows": [[0, 20], [38, 60]], "max_worker_seconds": 10.0}
+  ],
+  "settle_s": 5.0,
+  "request_timeout_s": 10.0,
+  "startup_timeout_s": 45
+}

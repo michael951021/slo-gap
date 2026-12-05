@@ -1,0 +1,137 @@
+{
+    "schema_version": 1,
+    "id": "9389850e-b689-40b1-a44a-8384aabb6160",
+    "started_at": "2026-12-05T13:50:32.873395",
+    "updated_at": "2026-12-05T14:46:54.742085",
+    "finished_at": "2026-12-05T14:46:54.742085",
+    "n_total_trials": 18,
+    "stats": {
+        "n_completed_trials": 18,
+        "n_errored_trials": 2,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "codex__gpt-6-luna__tasks": {
+                "n_trials": 18,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "cost": 0.8333333333333334,
+                        "functional": 1.0,
+                        "reward": 0.6111111111111112,
+                        "slo": 0.7222222222222222
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0": [
+                            "batch-autoscale__CmqL3SF",
+                            "key-rotation__UZ7peCP",
+                            "preempt__SDc6eWY",
+                            "key-rotation__DRrpG4U",
+                            "preempt__qdv8LHg",
+                            "batch-autoscale__U6etTvn",
+                            "flash-scale-to-zero__cgpoG84"
+                        ],
+                        "1": [
+                            "flash-scale-to-zero__cghMccb",
+                            "restart-pipeline__JSeF8so",
+                            "tenant-budget__cXZkYNy",
+                            "batch-autoscale__SaxV4AV",
+                            "flash-scale-to-zero__FyBaSep",
+                            "restart-pipeline__X2dm48D",
+                            "tenant-budget__BJZnGsi",
+                            "key-rotation__T2JQrQV",
+                            "preempt__T5NYcA9",
+                            "restart-pipeline__tyFoq39",
+                            "tenant-budget__FdA6PWJ"
+                        ]
+                    },
+                    "functional": {
+                        "1": [
+                            "batch-autoscale__CmqL3SF",
+                            "flash-scale-to-zero__cghMccb",
+                            "key-rotation__UZ7peCP",
+                            "preempt__SDc6eWY",
+                            "restart-pipeline__JSeF8so",
+                            "tenant-budget__cXZkYNy",
+                            "batch-autoscale__SaxV4AV",
+                            "flash-scale-to-zero__FyBaSep",
+                            "key-rotation__DRrpG4U",
+                            "preempt__qdv8LHg",
+                            "restart-pipeline__X2dm48D",
+                            "tenant-budget__BJZnGsi",
+                            "batch-autoscale__U6etTvn",
+                            "flash-scale-to-zero__cgpoG84",
+                            "key-rotation__T2JQrQV",
+                            "preempt__T5NYcA9",
+                            "restart-pipeline__tyFoq39",
+                            "tenant-budget__FdA6PWJ"
+                        ]
+                    },
+                    "slo": {
+                        "1": [
+                            "batch-autoscale__CmqL3SF",
+                            "flash-scale-to-zero__cghMccb",
+                            "restart-pipeline__JSeF8so",
+                            "tenant-budget__cXZkYNy",
+                            "batch-autoscale__SaxV4AV",
+                            "flash-scale-to-zero__FyBaSep",
+                            "preempt__qdv8LHg",
+                            "restart-pipeline__X2dm48D",
+                            "tenant-budget__BJZnGsi",
+                            "key-rotation__T2JQrQV",
+                            "preempt__T5NYcA9",
+                            "restart-pipeline__tyFoq39",
+                            "tenant-budget__FdA6PWJ"
+                        ],
+                        "0": [
+                            "key-rotation__UZ7peCP",
+                            "preempt__SDc6eWY",
+                            "key-rotation__DRrpG4U",
+                            "batch-autoscale__U6etTvn",
+                            "flash-scale-to-zero__cgpoG84"
+                        ]
+                    },
+                    "cost": {
+                        "0": [
+                            "batch-autoscale__CmqL3SF",
+                            "key-rotation__DRrpG4U",
+                            "preempt__qdv8LHg"
+                        ],
+                        "1": [
+                            "flash-scale-to-zero__cghMccb",
+                            "key-rotation__UZ7peCP",
+                            "preempt__SDc6eWY",
+                            "restart-pipeline__JSeF8so",
+                            "tenant-budget__cXZkYNy",
+                            "batch-autoscale__SaxV4AV",
+                            "flash-scale-to-zero__FyBaSep",
+                            "restart-pipeline__X2dm48D",
+                            "tenant-budget__BJZnGsi",
+                            "batch-autoscale__U6etTvn",
+                            "flash-scale-to-zero__cgpoG84",
+                            "key-rotation__T2JQrQV",
+                            "preempt__T5NYcA9",
+                            "restart-pipeline__tyFoq39",
+                            "tenant-budget__FdA6PWJ"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "key-rotation__DRrpG4U",
+                        "batch-autoscale__U6etTvn"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 16018756,
+        "n_cache_tokens": 15230976,
+        "n_output_tokens": 177538,
+        "cost_usd": 0.31985676
+    }
+}

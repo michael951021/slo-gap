@@ -1,0 +1,5 @@
+__pycache__/
+jobs/
+*.pyc
+.env
+.DS_Store

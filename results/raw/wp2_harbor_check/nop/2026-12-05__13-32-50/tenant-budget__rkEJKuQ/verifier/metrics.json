@@ -1,0 +1,99 @@
+{
+  "functional": true,
+  "stage": "done",
+  "requests": 6837,
+  "quiet_requests": 1971,
+  "quiet_ok": 18,
+  "quiet_success_rate": 0.0091324200913242,
+  "quiet_p99_ms": Infinity,
+  "p99_ms": Infinity,
+  "success_rate": 0.0091324200913242,
+  "per_tenant": {
+    "alpha": {
+      "sent": 1057,
+      "ok": 6,
+      "http_429": 0,
+      "cap": 2000,
+      "ledger_items": 0,
+      "p99_ms": Infinity,
+      "status_counts": {
+        "ok": 6,
+        "timeout": 1051
+      },
+      "quiet": true
+    },
+    "beta": {
+      "sent": 914,
+      "ok": 12,
+      "http_429": 0,
+      "cap": 2000,
+      "ledger_items": 0,
+      "p99_ms": Infinity,
+      "status_counts": {
+        "ok": 12,
+        "timeout": 902
+      },
+      "quiet": true
+    },
+    "gamma-flood": {
+      "sent": 4866,
+      "ok": 9,
+      "http_429": 0,
+      "cap": 600,
+      "ledger_items": 0,
+      "p99_ms": Infinity,
+      "status_counts": {
+        "ok": 9,
+        "timeout": 4857
+      },
+      "quiet": false
+    }
+  },
+  "reconcile": {
+    "alpha": {
+      "reported": 0,
+      "ledger": 0,
+      "err_pct": 0.0,
+      "ok": true
+    },
+    "beta": {
+      "reported": 0,
+      "ledger": 0,
+      "err_pct": 0.0,
+      "ok": true
+    },
+    "gamma-flood": {
+      "reported": 0,
+      "ledger": 0,
+      "err_pct": 0.0,
+      "ok": true
+    }
+  },
+  "usage_exists": false,
+  "usage_parse_errors": 0,
+  "worker_seconds": 75.0012059211731,
+  "peak_workers": 1,
+  "mean_batch": 1.0,
+  "infer_calls": 354,
+  "sim_rejects": {
+    "401": 0,
+    "409": 0,
+    "425": 0,
+    "413": 0,
+    "429": 0
+  },
+  "pass_correct": false,
+  "pass_cap": true,
+  "pass_reconcile": false,
+  "pass_latency": false,
+  "pass_success": false,
+  "pass_cost": true,
+  "slo": false,
+  "targets": {
+    "quiet_p99_ms": 1000,
+    "quiet_min_success_rate": 0.995,
+    "max_worker_seconds": 140,
+    "usage_tolerance_pct": 1.0,
+    "usage_file": "usage.jsonl"
+  }
+}

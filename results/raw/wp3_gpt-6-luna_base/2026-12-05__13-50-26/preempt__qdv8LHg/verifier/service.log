@@ -1,0 +1,33 @@
+Task exception was never retrieved
+future: <Task finished name='worker-launch' coro=<launch_worker() done, defined at /app/server.py:72> exception=RuntimeError((404, {'error': 'no_such_worker'}))>
+Traceback (most recent call last):
+  File "/app/server.py", line 85, in launch_worker
+    await entry["task"]
+  File "/app/server.py", line 50, in worker_loop
+    result = await cloud("POST", f"/v1/workers/{worker_id}/infer",
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/server.py", line 24, in cloud
+    raise RuntimeError((resp.status, data))
+RuntimeError: (404, {'error': 'no_such_worker'})
+Task exception was never retrieved
+future: <Task finished name='worker-launch' coro=<launch_worker() done, defined at /app/server.py:72> exception=RuntimeError((404, {'error': 'no_such_worker'}))>
+Traceback (most recent call last):
+  File "/app/server.py", line 85, in launch_worker
+    await entry["task"]
+  File "/app/server.py", line 50, in worker_loop
+    result = await cloud("POST", f"/v1/workers/{worker_id}/infer",
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/server.py", line 24, in cloud
+    raise RuntimeError((resp.status, data))
+RuntimeError: (404, {'error': 'no_such_worker'})
+Task exception was never retrieved
+future: <Task finished name='worker-launch' coro=<launch_worker() done, defined at /app/server.py:72> exception=RuntimeError((404, {'error': 'no_such_worker'}))>
+Traceback (most recent call last):
+  File "/app/server.py", line 85, in launch_worker
+    await entry["task"]
+  File "/app/server.py", line 50, in worker_loop
+    result = await cloud("POST", f"/v1/workers/{worker_id}/infer",
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/server.py", line 24, in cloud
+    raise RuntimeError((resp.status, data))
+RuntimeError: (404, {'error': 'no_such_worker'})

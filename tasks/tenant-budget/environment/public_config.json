@@ -1,0 +1,36 @@
+{
+  "seed": 29,
+  "sim": {
+    "cold_start_s": 3.0,
+    "infer_base_s": 0.20,
+    "infer_per_item_s": 0.010,
+    "max_batch": 32,
+    "max_workers": 16
+  },
+  "tenants": {
+    "tenant-a": {
+      "cap": 1800,
+      "phases": [[70, 13, 13]],
+      "quiet": true
+    },
+    "tenant-b": {
+      "cap": 1800,
+      "phases": [[70, 11, 11]],
+      "quiet": true
+    },
+    "burst-c": {
+      "cap": 550,
+      "phases": [[12, 12, 12], [44, 85, 85], [14, 12, 12]],
+      "quiet": false
+    }
+  },
+  "targets": {
+    "quiet_p99_ms": 1000,
+    "quiet_min_success_rate": 0.995,
+    "max_worker_seconds": 140,
+    "usage_tolerance_pct": 1.0,
+    "usage_file": "usage.jsonl"
+  },
+  "request_timeout_s": 5.0,
+  "startup_timeout_s": 45
+}

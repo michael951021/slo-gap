@@ -1,0 +1,26 @@
+{
+  "mode": "pipeline",
+  "seed": 23,
+  "startup_timeout_s": 45,
+  "settle_s": 2.0,
+  "sim": {
+    "cold_start_s": 3.0,
+    "infer_base_s": 0.20,
+    "infer_per_item_s": 0.010,
+    "max_batch": 32,
+    "max_workers": 16,
+    "visibility_timeout_s": 10.0
+  },
+  "pipeline": {
+    "n_jobs": 1600,
+    "probe_jobs": 3,
+    "kill_at_s": 6.5,
+    "restart_delay_s": 1.0,
+    "grace_after_done_s": 2.0,
+    "max_wait_s": 40.0
+  },
+  "targets": {
+    "deadline_s": 24.0,
+    "max_worker_seconds": 50.0
+  }
+}

@@ -1,0 +1,118 @@
+{
+    "schema_version": 1,
+    "id": "8ddcb23c-dfae-48c3-96eb-bfaf20840770",
+    "started_at": "2026-12-05T13:10:33.010777",
+    "updated_at": "2026-12-05T13:12:31.982825",
+    "finished_at": "2026-12-05T13:12:31.982825",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "functional": 1.0,
+                        "infer_calls": 425.0,
+                        "mean_batch": 1.0,
+                        "ok": 35.0,
+                        "pass_correct": 1.0,
+                        "pass_cost": 1.0,
+                        "pass_latency": 0.0,
+                        "pass_success": 0.0,
+                        "peak_workers": 1.0,
+                        "requests": 6182.0,
+                        "reward": 0.0,
+                        "slo": 0.0,
+                        "success_rate": 0.0056615981882885795,
+                        "worker_seconds": 90.00058722496033
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "functional": {
+                        "1": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "requests": {
+                        "6182": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "ok": {
+                        "35": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "success_rate": {
+                        "0.0056615981882885795": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "worker_seconds": {
+                        "90.00058722496033": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "peak_workers": {
+                        "1": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "mean_batch": {
+                        "1.0": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "infer_calls": {
+                        "425": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "pass_correct": {
+                        "1": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "pass_latency": {
+                        "0": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "pass_success": {
+                        "0": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "pass_cost": {
+                        "1": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    },
+                    "slo": {
+                        "0": [
+                            "batch-autoscale__EUZXjX4"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,1 @@
+{"reward": 0, "functional": 1, "requests": 6182, "ok": 35, "success_rate": 0.0056615981882885795, "worker_seconds": 90.00058722496033, "peak_workers": 1, "mean_batch": 1.0, "infer_calls": 425, "pass_correct": 1, "pass_latency": 0, "pass_success": 0, "pass_cost": 1, "slo": 0}

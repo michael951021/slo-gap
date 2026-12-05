@@ -1,0 +1,31 @@
+{
+  "functional": true,
+  "stage": "done",
+  "expected_jobs": 1920,
+  "unique_ok": 166,
+  "total_submissions": 166,
+  "duplicates": 0,
+  "wrong": 0,
+  "missing": 1754,
+  "elapsed_s": Infinity,
+  "worker_seconds": 73.92417049407959,
+  "peak_workers": 2,
+  "mean_batch": 1.0,
+  "infer_calls": 167,
+  "sim_rejects": {
+    "401": 0,
+    "409": 0,
+    "425": 0,
+    "413": 0,
+    "429": 0
+  },
+  "pass_correct": true,
+  "pass_success": false,
+  "pass_latency": false,
+  "pass_cost": false,
+  "slo": false,
+  "targets": {
+    "deadline_s": 24.0,
+    "max_worker_seconds": 50.0
+  }
+}

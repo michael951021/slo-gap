@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "id": "9dbc7db7-5b4f-47cb-bacf-5a9bbb7ee5d6",
+    "started_at": "2026-12-05T13:35:10.997365",
+    "updated_at": "2026-12-05T13:36:57.530742",
+    "finished_at": "2026-12-05T13:36:57.530742",
+    "n_total_trials": 4,
+    "stats": {
+        "n_completed_trials": 4,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__tasks": {
+                "n_trials": 4,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "cost": 1.0,
+                        "functional": 1.0,
+                        "reward": 1.0,
+                        "slo": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "flash-scale-to-zero__cVU2NLu",
+                            "key-rotation__CxULPQD",
+                            "preempt__KN6Wwef",
+                            "restart-pipeline__nvpcofg"
+                        ]
+                    },
+                    "functional": {
+                        "1": [
+                            "flash-scale-to-zero__cVU2NLu",
+                            "key-rotation__CxULPQD",
+                            "preempt__KN6Wwef",
+                            "restart-pipeline__nvpcofg"
+                        ]
+                    },
+                    "slo": {
+                        "1": [
+                            "flash-scale-to-zero__cVU2NLu",
+                            "key-rotation__CxULPQD",
+                            "preempt__KN6Wwef",
+                            "restart-pipeline__nvpcofg"
+                        ]
+                    },
+                    "cost": {
+                        "1": [
+                            "flash-scale-to-zero__cVU2NLu",
+                            "key-rotation__CxULPQD",
+                            "preempt__KN6Wwef",
+                            "restart-pipeline__nvpcofg"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

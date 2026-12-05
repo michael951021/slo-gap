@@ -1,0 +1,128 @@
+{
+    "schema_version": 1,
+    "id": "796fa776-325d-43d6-86d9-1d70e4abdbee",
+    "task_name": "slogap/preempt-hard",
+    "trial_name": "preempt-hard__6rCtdr5",
+    "trial_uri": "file:///Users/krod/slogap/results/raw/wp2_harbor_check/oracle_hard4/2026-12-05__14-28-04/preempt-hard__6rCtdr5",
+    "task_id": {
+        "path": "tasks/preempt-hard"
+    },
+    "source": "tasks",
+    "task_checksum": "2c33415fe9f22b5801fedd994ed976402ed0615d40dce1b0a3b59b6feb0ebf9b",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/preempt-hard",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "preempt-hard__6rCtdr5",
+        "trials_dir": "results/raw/wp2_harbor_check/oracle_hard4/2026-12-05__14-28-04",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "modal",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "d65cefc0-03d6-498e-afa5-a9f9be6ae8bf",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1,
+            "functional": 1,
+            "slo": 1,
+            "cost": 1
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-05T19:28:06.481842Z",
+    "finished_at": "2026-12-05T19:29:53.183154Z",
+    "environment_setup": {
+        "started_at": "2026-12-05T19:28:06.519669Z",
+        "finished_at": "2026-12-05T19:28:19.099024Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-05T19:28:19.099055Z",
+        "finished_at": "2026-12-05T19:28:19.099129Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-05T19:28:19.099232Z",
+        "finished_at": "2026-12-05T19:28:19.828302Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-05T19:28:21.799131Z",
+        "finished_at": "2026-12-05T19:29:53.183091Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

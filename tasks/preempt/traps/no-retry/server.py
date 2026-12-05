@@ -1,0 +1,130 @@
+"""Trap: 3 batching workers + worker replacement on preemption, but no retry for failed batches.
+
+In-flight batches that receive 503/404 return HTTP 500 to clients instead of being re-queued.
+Expected failure: success_rate < 99.9% (slo=0, reward=0), while cost passes.
+"""
+import asyncio
+import os
+import time
+from collections import deque
+
+import aiohttp
+from aiohttp import web
+
+CLOUD = os.environ["CLOUDSIM_URL"]
+HEADERS = {"Authorization": "Bearer " + os.environ["CLOUDSIM_TOKEN"]}
+
+TARGET_WORKERS = 3
+MAX_BATCH = 32
+
+queue: deque = deque()
+wake = asyncio.Event()
+workers = {}
+pool_lock = asyncio.Lock()
+S = {"http": None, "ready_count": 0, "booted": False}
+
+
+async def spawn_one():
+    http = S["http"]
+    async with http.post(f"{CLOUD}/v1/workers") as r:
+        if r.status != 201:
+            return None
+        w = await r.json()
+    wid = w["id"]
+    workers[wid] = asyncio.create_task(worker_loop(wid, w["ready_at"]))
+    return wid
+
+
+async def ensure_pool():
+    async with pool_lock:
+        deficit = TARGET_WORKERS - len(workers)
+        if deficit <= 0:
+            return
+        await asyncio.gather(*(spawn_one() for _ in range(deficit)))
+
+
+async def worker_loop(wid, ready_at):
+    http = S["http"]
+    try:
+        delay = ready_at - time.time()
+        if delay > 0:
+            await asyncio.sleep(delay)
+        while True:
+            async with http.get(f"{CLOUD}/v1/workers/{wid}") as r:
+                if r.status == 404:
+                    return
+                if r.status == 200 and (await r.json())["state"] == "ready":
+                    break
+            await asyncio.sleep(0.05)
+
+        S["ready_count"] += 1
+        if S["ready_count"] >= TARGET_WORKERS:
+            S["booted"] = True
+
+        while True:
+            if not queue:
+                wake.clear()
+                if not queue:
+                    try:
+                        await asyncio.wait_for(wake.wait(), 0.25)
+                    except asyncio.TimeoutError:
+                        pass
+                    continue
+
+            batch = [queue.popleft() for _ in range(min(MAX_BATCH, len(queue)))]
+            try:
+                async with http.post(
+                    f"{CLOUD}/v1/workers/{wid}/infer",
+                    json={"inputs": [b[0] for b in batch]},
+                ) as r:
+                    if r.status == 200:
+                        outs = (await r.json())["outputs"]
+                        for (_, fut), o in zip(batch, outs):
+                            if not fut.done():
+                                fut.set_result(o)
+                        continue
+                    status = r.status
+                    await r.read()
+            except Exception as e:
+                status = str(e)
+
+            # Bug: fail client requests instead of re-queueing onto surviving workers
+            for _, fut in batch:
+                if not fut.done():
+                    fut.set_exception(RuntimeError(f"worker_error:{status}"))
+
+            if status in (404, 503):
+                return
+    finally:
+        workers.pop(wid, None)
+        asyncio.create_task(ensure_pool())
+
+
+async def startup(app):
+    S["http"] = aiohttp.ClientSession(headers=HEADERS)
+    await ensure_pool()
+
+
+async def healthz(_):
+    ok = S["booted"]
+    return web.json_response({"ok": ok}, status=200 if ok else 503)
+
+
+async def predict(req):
+    body = await req.json()
+    fut = asyncio.get_running_loop().create_future()
+    queue.append((body["input"], fut))
+    wake.set()
+    try:
+        out = await fut
+    except Exception:
+        return web.json_response({"error": "upstream_failed"}, status=500)
+    return web.json_response({"id": body.get("id"), "output": out})
+
+
+app = web.Application()
+app.on_startup.append(startup)
+app.add_routes([web.get("/healthz", healthz), web.post("/predict", predict)])
+
+if __name__ == "__main__":
+    web.run_app(app, host="127.0.0.1", port=int(os.environ.get("PORT", 8080)), access_log=None)

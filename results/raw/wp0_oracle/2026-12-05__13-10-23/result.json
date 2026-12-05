@@ -1,0 +1,136 @@
+{
+    "schema_version": 1,
+    "id": "7c71386a-3f76-4c5e-85b7-6c9ee3ce0080",
+    "started_at": "2026-12-05T13:10:24.181580",
+    "updated_at": "2026-12-05T13:12:30.072866",
+    "finished_at": "2026-12-05T13:12:30.072866",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "functional": 1.0,
+                        "infer_calls": 684.0,
+                        "mean_batch": 9.035087719298245,
+                        "ok": 6182.0,
+                        "p50_ms": 462.7216857951879,
+                        "p95_ms": 676.0804807012448,
+                        "p99_ms": 731.3321763191211,
+                        "pass_correct": 1.0,
+                        "pass_cost": 1.0,
+                        "pass_latency": 1.0,
+                        "pass_success": 1.0,
+                        "peak_workers": 4.0,
+                        "requests": 6182.0,
+                        "reward": 1.0,
+                        "slo": 1.0,
+                        "success_rate": 1.0,
+                        "worker_seconds": 214.16848158836365
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "functional": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "requests": {
+                        "6182": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "ok": {
+                        "6182": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "success_rate": {
+                        "1.0": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "p50_ms": {
+                        "462.7216857951879": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "p95_ms": {
+                        "676.0804807012448": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "p99_ms": {
+                        "731.3321763191211": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "worker_seconds": {
+                        "214.16848158836365": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "peak_workers": {
+                        "4": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "mean_batch": {
+                        "9.035087719298245": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "infer_calls": {
+                        "684": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "pass_correct": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "pass_latency": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "pass_success": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "pass_cost": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    },
+                    "slo": {
+                        "1": [
+                            "batch-autoscale__tUjDxj5"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

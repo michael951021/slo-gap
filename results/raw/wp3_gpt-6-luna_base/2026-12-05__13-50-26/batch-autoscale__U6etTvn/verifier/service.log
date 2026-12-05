@@ -1,0 +1,22 @@
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<worker_loop() done, defined at /app/server.py:48> wait_for=<Future cancelled>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-21' coro=<worker_loop() done, defined at /app/server.py:48> wait_for=<Future cancelled>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-30' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-26' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-294' coro=<worker_loop() done, defined at /app/server.py:48> wait_for=<Future cancelled>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-179' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-229' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-265' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-341' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-412' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-518' coro=<worker_loop() running at /app/server.py:51> wait_for=<Future pending cb=[Task.task_wakeup()]>>

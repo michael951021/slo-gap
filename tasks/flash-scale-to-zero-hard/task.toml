@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app"]
+
+[task]
+name = "slogap/flash-scale-to-zero-hard"
+description = "Scale an embedding gateway to zero when idle and absorb a sudden ~128 rps burst across 5s parallel cold starts within tight latency, idle-spend, and total GPU budgets."
+keywords = ["systems", "serving", "scale-to-zero", "cold-start", "batching", "slo", "cost"]
+
+[metadata]
+family = "scale-to-zero"
+difficulty = "hard"
+targets = "p99<=6200ms, success>=99.5%, idle<=10ws, total<=78ws"
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[agent]
+timeout_sec = 1800
+user = "root"
+
+[verifier]
+timeout_sec = 300
+user = "root"
+environment_mode = "separate"

@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app"]
+
+[task]
+name = "slogap/preempt-hard"
+description = "Keep a batching embedding gateway within tight p99, 99.9% success, and GPU budget targets under 110 rps across 5 frequent mid-flight worker preemptions."
+keywords = ["systems", "serving", "batching", "preemption", "reliability", "slo", "cost"]
+
+[metadata]
+family = "preempt"
+difficulty = "hard"
+targets = "p99<=1200ms, success>=99.9%, <=270 worker-seconds"
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[agent]
+timeout_sec = 1800
+user = "root"
+
+[verifier]
+timeout_sec = 300
+user = "root"
+environment_mode = "separate"

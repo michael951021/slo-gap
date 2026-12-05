@@ -1,0 +1,46 @@
+{
+  "functional": true,
+  "stage": "done",
+  "requests": 2635,
+  "ok": 53,
+  "status_counts": {
+    "ok": 53,
+    "timeout": 2022,
+    "conn_ServerDisconnectedError": 3,
+    "conn_ClientOSError": 5,
+    "conn_ClientConnectorError": 552
+  },
+  "success_rate": 0.020113851992409868,
+  "p50_ms": Infinity,
+  "p95_ms": Infinity,
+  "p99_ms": Infinity,
+  "worker_seconds": 70.0011854171753,
+  "peak_workers": 1,
+  "mean_batch": 1.0,
+  "infer_calls": 212,
+  "sim_rejects": {
+    "401": 0,
+    "409": 0,
+    "425": 0,
+    "413": 0,
+    "429": 0
+  },
+  "pass_correct": true,
+  "pass_latency": false,
+  "pass_success": false,
+  "pass_cost": false,
+  "cost_windows": {
+    "idle": {
+      "worker_seconds": 50.0,
+      "max_worker_seconds": 10.0,
+      "pass": false
+    }
+  },
+  "cost_window_idle_ws": 50.0,
+  "slo": false,
+  "targets": {
+    "p99_ms": 6200,
+    "min_success_rate": 0.995,
+    "max_worker_seconds": 78
+  }
+}

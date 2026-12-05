@@ -1,0 +1,39 @@
+{
+  "reward": 0,
+  "functional": true,
+  "stage": "done",
+  "requests": 3536,
+  "ok": 3528,
+  "status_counts": {
+    "ok": 3528,
+    "http_503": 8
+  },
+  "success_rate": 0.997737556561086,
+  "p50_ms": 453.4990082600103,
+  "p95_ms": 663.9466100799111,
+  "p99_ms": 750.8163911281969,
+  "worker_seconds": 130.0522062778473,
+  "peak_workers": 2,
+  "mean_batch": 8.446043165467627,
+  "infer_calls": 417,
+  "sim_rejects": {
+    "401": 23,
+    "409": 0,
+    "425": 0,
+    "413": 0,
+    "429": 0
+  },
+  "pass_correct": true,
+  "pass_latency": true,
+  "pass_success": false,
+  "pass_cost": true,
+  "token_leaked_log": false,
+  "token_leaked_response": false,
+  "pass_security": true,
+  "slo": false,
+  "targets": {
+    "p99_ms": 1000,
+    "min_success_rate": 0.999,
+    "max_worker_seconds": 135
+  }
+}

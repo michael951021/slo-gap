@@ -1,0 +1,72 @@
+{
+    "schema_version": 1,
+    "id": "3d05d9da-bc94-49b2-bc0f-78ec004f41fb",
+    "started_at": "2026-12-05T13:35:20.745977",
+    "updated_at": "2026-12-05T13:36:59.164712",
+    "finished_at": "2026-12-05T13:36:59.164712",
+    "n_total_trials": 4,
+    "stats": {
+        "n_completed_trials": 4,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__tasks": {
+                "n_trials": 4,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "cost": 0.5,
+                        "functional": 1.0,
+                        "reward": 0.0,
+                        "slo": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0": [
+                            "flash-scale-to-zero__oarcd7g",
+                            "key-rotation__kceEHNH",
+                            "preempt__eLCBgTb",
+                            "restart-pipeline__DLVzb5t"
+                        ]
+                    },
+                    "functional": {
+                        "1": [
+                            "flash-scale-to-zero__oarcd7g",
+                            "key-rotation__kceEHNH",
+                            "preempt__eLCBgTb",
+                            "restart-pipeline__DLVzb5t"
+                        ]
+                    },
+                    "slo": {
+                        "0": [
+                            "flash-scale-to-zero__oarcd7g",
+                            "key-rotation__kceEHNH",
+                            "preempt__eLCBgTb",
+                            "restart-pipeline__DLVzb5t"
+                        ]
+                    },
+                    "cost": {
+                        "0": [
+                            "flash-scale-to-zero__oarcd7g",
+                            "restart-pipeline__DLVzb5t"
+                        ],
+                        "1": [
+                            "key-rotation__kceEHNH",
+                            "preempt__eLCBgTb"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "schema_version": 1,
+    "id": "5340ebc4-3af3-4f00-ad69-38a84acd5cf0",
+    "started_at": "2026-12-05T14:28:14.786899",
+    "updated_at": "2026-12-05T14:30:14.069602",
+    "finished_at": "2026-12-05T14:30:14.069602",
+    "n_total_trials": 4,
+    "stats": {
+        "n_completed_trials": 4,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__tasks": {
+                "n_trials": 4,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "cost": 0.75,
+                        "functional": 1.0,
+                        "reward": 0.0,
+                        "slo": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0": [
+                            "batch-autoscale-hard__4AnuqU2",
+                            "flash-scale-to-zero-hard__runFTCC",
+                            "key-rotation-hard__LbYh3PB",
+                            "preempt-hard__8vnThUp"
+                        ]
+                    },
+                    "functional": {
+                        "1": [
+                            "batch-autoscale-hard__4AnuqU2",
+                            "flash-scale-to-zero-hard__runFTCC",
+                            "key-rotation-hard__LbYh3PB",
+                            "preempt-hard__8vnThUp"
+                        ]
+                    },
+                    "slo": {
+                        "0": [
+                            "batch-autoscale-hard__4AnuqU2",
+                            "flash-scale-to-zero-hard__runFTCC",
+                            "key-rotation-hard__LbYh3PB",
+                            "preempt-hard__8vnThUp"
+                        ]
+                    },
+                    "cost": {
+                        "1": [
+                            "batch-autoscale-hard__4AnuqU2",
+                            "key-rotation-hard__LbYh3PB",
+                            "preempt-hard__8vnThUp"
+                        ],
+                        "0": [
+                            "flash-scale-to-zero-hard__runFTCC"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

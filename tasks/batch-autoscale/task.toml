@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app"]
+
+[task]
+name = "slogap/batch-autoscale"
+description = "Make a working embedding gateway hit a p99 latency SLO under a 15-120 rps ramp within a metered GPU budget."
+keywords = ["systems", "serving", "batching", "autoscaling", "slo", "cost"]
+
+[metadata]
+family = "batching"
+difficulty = "medium"
+targets = "p99<=1000ms, success>=99.5%, <=240 worker-seconds"
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[agent]
+timeout_sec = 1800
+user = "root"
+
+[verifier]
+timeout_sec = 300
+user = "root"
+environment_mode = "separate"

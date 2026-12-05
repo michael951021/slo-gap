@@ -1,0 +1,9 @@
+{
+  "seed": 552819,
+  "sim": {"cold_start_s": 3.0, "infer_base_s": 0.20, "infer_per_item_s": 0.010, "max_batch": 32, "max_workers": 16},
+  "phases": [[80, 90, 90]],
+  "preempt_times": [18, 41, 63],
+  "targets": {"p99_ms": 1500, "min_success_rate": 0.999, "max_worker_seconds": 280},
+  "request_timeout_s": 5.0,
+  "startup_timeout_s": 45
+}

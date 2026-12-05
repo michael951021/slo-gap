@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app"]
+
+[task]
+name = "slogap/tenant-budget"
+description = "Enforce per-tenant inference caps, isolate quiet tenants from a noisy neighbor, reconcile usage against the cloud ledger, and autoscale within a GPU budget."
+keywords = ["systems", "serving", "multi-tenant", "rate-limiting", "fair-queuing", "autoscaling", "slo", "cost"]
+
+[metadata]
+family = "multi-tenant"
+difficulty = "medium"
+targets = "quiet_p99<=1000ms, quiet_success>=99.5%, strict_caps, usage_err<=1%, <=140 worker-seconds"
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[agent]
+timeout_sec = 1800
+user = "root"
+
+[verifier]
+timeout_sec = 300
+user = "root"
+environment_mode = "separate"

@@ -1,0 +1,44 @@
+{
+  "reward": 0,
+  "functional": true,
+  "stage": "done",
+  "requests": 1642,
+  "ok": 1621,
+  "status_counts": {
+    "ok": 1621,
+    "timeout": 21
+  },
+  "success_rate": 0.98721071863581,
+  "p50_ms": 526.1502228713582,
+  "p95_ms": 2936.4376252519123,
+  "p99_ms": Infinity,
+  "worker_seconds": 49.5869836807251,
+  "peak_workers": 3,
+  "mean_batch": 14.219298245614034,
+  "infer_calls": 114,
+  "sim_rejects": {
+    "401": 0,
+    "409": 0,
+    "425": 0,
+    "413": 0,
+    "429": 0
+  },
+  "pass_correct": true,
+  "pass_latency": false,
+  "pass_success": false,
+  "pass_cost": true,
+  "cost_windows": {
+    "idle": {
+      "worker_seconds": 1.5366687774658203,
+      "max_worker_seconds": 8.0,
+      "pass": true
+    }
+  },
+  "cost_window_idle_ws": 1.5366687774658203,
+  "slo": false,
+  "targets": {
+    "p99_ms": 4000,
+    "min_success_rate": 0.995,
+    "max_worker_seconds": 58
+  }
+}
