@@ -2,6 +2,8 @@
 
 > **Cloud services that work — and miss their latency and cost targets.**
 
+**[Full Write-Up (`WRITEUP.md`)](WRITEUP.md)** · **[Demo Video (`demo.mp4`, 2:49)](demo.mp4)** · **[Results Summary](results/summary.md)** · **[Failure Taxonomy](results/failure_taxonomy.md)**
+
 **SLO-Gap** is a Harbor-native systems evaluation suite that grades AI coding agents simultaneously on **three coupled production gates**:
 
 1. **`functional`** — Does the service start cleanly and answer unhurried requests/jobs with cryptographically verified outputs?
